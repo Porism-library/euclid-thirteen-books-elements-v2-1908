@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Euclid, The Thirteen Books of Euclid's Elements, Volume II, Cambridge University Press, 1908. -->
+<!-- Catalog record: books/euclid-thirteen-books-elements-v2-1908.yml.  Scan: internet-archive thirteenbookseu00heibgoog. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-euclid-thirteen-books-elements-v2-1908">
+        <title>The Thirteen Books of Euclid's Elements, Volume II</title>
+        <subtitle>Translated with introduction and commentary by T. L. Heath</subtitle>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+
+        </frontmatter>
+
+        <!-- Original: III. Book III, printed pages 1-77 -->
+        <xi:include href="entries/book-3.ptx"/>
+        <!-- Original: IV. Book IV, printed pages 78-111 -->
+        <xi:include href="entries/book-4.ptx"/>
+        <!-- Original: V. Book V, printed pages 112-186 -->
+        <xi:include href="entries/book-5.ptx"/>
+        <!-- Original: VI. Book VI, printed pages 187-276 -->
+        <xi:include href="entries/book-6.ptx"/>
+        <!-- Original: VII. Book VII, printed pages 277-344 -->
+        <xi:include href="entries/book-7.ptx"/>
+        <!-- Original: VIII. Book VIII, printed pages 345-383 -->
+        <xi:include href="entries/book-8.ptx"/>
+        <!-- Original: IX. Book IX, printed pages 384-426 -->
+        <xi:include href="entries/book-9.ptx"/>
+
+        <backmatter>
+            <!-- Original: Index of Greek words and forms, printed pages 427-430 -->
+            <xi:include href="entries/index-greek.ptx"/>
+            <!-- Original: English index, printed pages 431-437 -->
+            <xi:include href="entries/index-english.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
